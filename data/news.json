@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T18:16:14.103776",
+  "last_updated": "2026-11-28T23:45:46.608118",
   "articles": [
     {
       "title": "Colombia races for counter-drone tech as militant groups embrace drones as frontline weapons - Breaking Defense",
@@ -12,12 +12,6 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jZzdGanhBdnFRamVvcTlQZGVCTjA3UTM4NmVFX0NEbm9pdWpXcWgyN2F6LS1GaHlMRHB3UTNPTnVSZmxCUERzM1RFREIwYlRfM1czaE1BTWVKRHZFNUVsWHFR?oc=5",
       "published": "Fri, 13 Nov 2026 08:00:00 GMT",
       "source": "FedScoop"
-    },
-    {
-      "title": "Judge Blocks Trump's Arch, Calls Its Drone Defense Claim Not Credible - DroneXL",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRjBiUFplRXNiT1hZLTVBb3NtSlFIbjhGMk1QSi0xVTh4eVBacU1CTjRuVzVuSXlrMHJhaWJLd01PSDZzRnBMS0ZRdEdab0MxZzdSMl9FT2JyVmFIVkhhRDZ6cGNvR1MzTEVxNngwM2d1NC0tVy1rRE5zRFpNd1R4LWZUNXVhdUQzNzZCZVB2RTRQWDNDUG5B?oc=5",
-      "published": "Wed, 25 Nov 2026 14:24:00 GMT",
-      "source": "DroneXL"
     },
     {
       "title": "Drone, meet bullet \u2014 companies develop new counter UAS capability | Business of Defense - Part 3 - Defense News",
@@ -50,22 +44,34 @@
       "source": "Dronelife"
     },
     {
+      "title": "DroneShield Achieves Initial Operational Capability for Layered Counter-UAS Solution Supporting JIATF-401 - sUAS News",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYzVuVTg1SmlJRXVOZkJuYnUxekxWMktULUdCZXBwUTFFbHYzZ0dJbWRCMGVheWN4N0pDelhEdHB3ZmhTRjVXTUp2cFBJX3VGYWJSRGl2QjN0YTFiZ2NDQldGWDcyWjdUeVJuN2R3czBuSmZVOXRxcXFYdmI4cmR0Z2lnTFpteDZwVEJ1bzJJd21TWERicHN6WEZfd0s1SWRuTTlBdFdURHVMejVJRE4tWXM3Qmc3VHNYdDAtblZGdE1nbnhQRkJwMmU5NEpNM3dTUWdnRWx3?oc=5",
+      "published": "Tue, 24 Nov 2026 09:19:03 GMT",
+      "source": "sUAS News"
+    },
+    {
       "title": "US vows to speed up deployment of counter-drone systems to address threats - Reuters",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYlhuQjFFMzFiTkdfNTFPVmhTYzR0dnUxNVdadHhVVWRITjlPaEFnWm92QXBoR0tIVW1rQXNQODllLTNQUkVHMUVmSFI4emRCTVc3NVVONkRNci03UUlXa1VUcV9vSkx3dWxYUjdJNlEwcEVvZmRiUlZrWTRaN243dGcwZW96SkhCeVhVblNzd0NqODROVncyeEo3aGVRX3FqZ09iMEozSFVLQ2NITTh4N0d5U0RvNExIT3J0Z0FaLUZPanNfXzJB?oc=5",
       "published": "Mon, 09 Nov 2026 08:00:00 GMT",
       "source": "Reuters"
     },
     {
-      "title": "DroneShield Achieves Initial Operational Capability for Layered Counter-UAS Solution Supporting JIATF-401 - European Security & Defence",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zdmVlQ2hHUjdkQ2JjWEpLS3JpeHJnUW1YNm9vUWVTZHNWVGhkRUhTVVBMblNFQVFPRTZqYWVqb092MTR3LVh4eWl5M0RRQzRqVlRmbWsyYTYxMUNSYjJ2QUZKSkJfdWFIUUJmLTkyQW41VWNMMlRIdkhnajVsejQ?oc=5",
-      "published": "Tue, 24 Nov 2026 07:32:54 GMT",
-      "source": "European Security & Defence"
+      "title": "DroneShield Layered Counter-Drone Site Operational For JIATF-401 - DroneXL",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQczIwYUZmbHNXMzNUNDNxUTFCWnVJTDBESmttOHEwMDNDM0pjMk5iNHlqdnN4SjNtZWZJazdYS2paRTlDM2dMQlY4S2d3bnBNV0puRDdaVzZaalNhWTdITXhmNXZrZHBaaWtmd3pLUFkyMFRWZURYQl9EZnd1ckRFaHlBOThZWVByN0dzME9KU20wRlVMQlE?oc=5",
+      "published": "Mon, 23 Nov 2026 22:36:00 GMT",
+      "source": "DroneXL"
     },
     {
       "title": "NATO\u2019s $40 Billion Counter-Drone Imperative - Defense Security Monitor",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS3FDWGJnUXEzNGZ5emJLR0c1c2lUWnNGS0xLQkVTOWdMaFlzRnJ0dEVKUlZ2VDFqcDBqbDVwU1g5T3JVcHZBYXZBc0gtblV6NS1LRHJNUG1lR1cxMTc0Z19rNWQ1akZuTHNNeW1SdFV3cnlJcHRQX3ViT2N3dmdpZFJ0RUhrTHNveEtuQU5hMDN0aHdNeXc?oc=5",
-      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "published": "Tue, 17 Nov 2026 14:00:23 GMT",
       "source": "Defense Security Monitor"
+    },
+    {
+      "title": "DroneShield reaches initial operational capability with fixed-site counter-drone system for Pentagon task force - Defence Industry Europe",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOURKTV9VTHlISTF2Y1pMaGhXWk0wLXJUZTNPVFZkVVlEVndJZHNJRDctbDcwZ0toaV81d09sM0V2a2ozSlVIbnBsTkNRM0xOWVAxa3Y2aGlOZk8xU2YtN0s0QWhTZU54aDhsX09TeW8wV2V3Y0JieFFfTW1xLUp5YXFQTkp1Q2Q2NE1oaV84V2MtWUUweWNYbldHcDFsemlMYkcwNDhsQU9kS2pHUmktZTF6ckhtWlhZQlQxVS1wNU5SRzRxOGZWM1FjMHNJZVJCMzdENnhkaw?oc=5",
+      "published": "Tue, 24 Nov 2026 11:17:45 GMT",
+      "source": "Defence Industry Europe"
     },
     {
       "title": "U.S. Army Selects Xtremis for AUGUR SHIELD Contract to Advance Counter-Drone Defense - uasweekly.com",
@@ -86,12 +92,6 @@
       "source": "Military Times"
     },
     {
-      "title": "Defense Companies Are Racing to Build Autonomous Drone Businesses (CHGA, ONDS, DPRO, PDYN) - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT0Z6UVBBWm1nZmhqWHhDdXhRUER1elg1enQ4VEpNVFZLcTFidjhadmpLTDVrWUk5SlFNMGlYcF9wVXE1THdfODd3ZmlqNXhUSkJGOFFzNFpyZ2VHbWNqRU9maHZKbFJ6RF9MTFpHNnd0dGFQeDVkWTJZWHlPdEY0SmphNGFxS2dNVjBFdUxXWVc2LXRlMThoWXZhdDFrRm5fQ2pGdTBNcFFueDFVNzNLbENidEhhUzctTWxzcmF2M2dDYUlPZHNENlZEemlSUEc2Vi03ekJfdnNrTlZTdExuaw?oc=5",
-      "published": "Tue, 24 Nov 2026 12:00:11 GMT",
-      "source": "TradingView"
-    },
-    {
       "title": "Hegseth issues \u2018corrected copy\u2019 of recently unveiled counter-drone guidance - DefenseScoop",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmd0Z3BYZi1rdVhaZkphcmV4aUZrOG9ZN0ppT3Z6V0lscTUzcURKSi1sTGd4QkhlRndVQkV1NURWZ3BQTjFoaHlIbmYydUZudElReUFPWXRueG4zaVZkaEFjZ2JBb1VvTldKWHJSejROMW5KRnRJdHo3V1RTUlM3UzlUdnR6eUlzOXBrTlM5WUpWZEFqUktLREhMX0tmM1E0SUZnRkptQW5ETWYzVHZr?oc=5",
       "published": "Tue, 10 Nov 2026 08:00:00 GMT",
@@ -110,16 +110,16 @@
       "source": "FedScoop"
     },
     {
-      "title": "Pentagon Selects Seven Counter-Drone Laser Systems for Live-Fire Competition - Dronelife",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11OTV6R3lfSjh2RXBDODNCM3k1Rzktb0pDMXp3SHpTaFJVcU5FZGdUMElYUTZycFkxSkREVl9ORGliQzA1SlItNEtYcFQ0Z1BiZlNrRjgwTFliR0JtZm5TMkh2NF95cUJiX0Q2RWdOeHpxYWlib2k1Vno1TTNMSHc?oc=5",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "source": "Dronelife"
-    },
-    {
       "title": "Counter-UAS task force turns to Intelligence Community for input on real-world threat assessments - DefenseScoop",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaFNUbERZVm80MEVtQURjc0hEQVRVNHR4NmtSQ1IyNDBkTHBZNl9XTTNtc2VrWjJ5SFhDb2hpdE1oV0FPa3ZDMmVwYUR4TDBxVU9NZVByN1ppYU5kUlR2cGRmZzBfQ3pHT0xnNzlMZU9aLXFNV1RMbGcxSkxqbkpublpEbXZUVTBzenZ2TWtCcDQ5dTRzM3V5clFKSGJScW5hN21lOTRn?oc=5",
       "published": "Thu, 12 Nov 2026 08:00:00 GMT",
       "source": "DefenseScoop"
+    },
+    {
+      "title": "Judge Blocks Trump's Arch, Calls Its Drone Defense Claim Not Credible - DroneXL",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRjBiUFplRXNiT1hZLTVBb3NtSlFIbjhGMk1QSi0xVTh4eVBacU1CTjRuVzVuSXlrMHJhaWJLd01PSDZzRnBMS0ZRdEdab0MxZzdSMl9FT2JyVmFIVkhhRDZ6cGNvR1MzTEVxNngwM2d1NC0tVy1rRE5zRFpNd1R4LWZUNXVhdUQzNzZCZVB2RTRQWDNDUG5B?oc=5",
+      "published": "Wed, 25 Nov 2026 14:24:00 GMT",
+      "source": "DroneXL"
     }
   ]
 }
