@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-07T03:55:56.591904",
+  "last_updated": "2026-12-07T14:52:16.491559",
   "articles": [
-    {
-      "title": "Lockheed Martin, Drone Round to Pair Live-Fire Counter-Drone Ammunition With SIMRES Training - Inside Unmanned Systems",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0xLSHozZEdtVWVKdXliTzExcWlueHVza3ZvSFo0WE1PR254SWNQMXFfcV9iY3JKd3E5amotLUM5VG1yRmoxYkVIa0ZZWVpjNlFlbmRYOVVwb1JhcVlNdGlJT28zZ0NGN0dERDdKV1BWcHFoS0tKRlJMNS1peFpuTVBfM0lmSU9YbzhBbXlieHRrRENnbmpsQ1lwRDd0LUxOOE84R1RNR3FVbGxCdm1RUzA1LWRyZ2o5bDZrRFdsamRsLS1J?oc=5",
-      "published": "Thu, 03 Dec 2026 21:37:23 GMT",
-      "source": "Inside Unmanned Systems"
-    },
     {
       "title": "Australian Drone-Defense Firm Wins Multimillion-Dollar Pentagon Marketplace Orders - Streetwise Reports",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVzFvMmdKbHhoa1o5Sm5scWozSTFyRlhsTnBCanhndi1JX0toRU9JZUNkQTk1Q0E2RkVydnhGUi1xQ3JGX2I1ZVh2aVNfRk1wU1ZSbnR2X1U2dHFOVXJKeElpRjhvUU9xQTh0bWV4MDVrZDRaZ2lHQW5vX3B0MEh6WTBJTHgzbHFtYy1CbTFRMDhqVUxNZjdVd2tvQnRVZFpKUjdfVEh6bnJrTE9DU21DYXU2X1RhUjluY2pEeEwzeTdhYnJmYW43VjVSM21icjFNaS1JQTdVVQ?oc=5",
       "published": "Fri, 04 Dec 2026 15:38:21 GMT",
       "source": "Streetwise Reports"
+    },
+    {
+      "title": "What FPV Attack Profiles Reveal About Close-Range Drone Defense - Unmanned Systems Technology",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdVRmSE0zRi02aGNveFJWTlBTYU1UUTBSNGtCV3J0S3hIbUxlQ2RPaTdsNmpZS1c4VU05NXhHTEdjZG1STjI2Y0RydHg3bnVRYXVqbnN3S244ejY5bHozSHhrZi05TklvSTBCWml6eHg0M21aZ210UVRHZjRRTlc5cHVvN0dkcVdNaWU2X0ZBNHBCcnRKcXdPYkFMS3BpYUdTWHMyYm5oQ2V5NUxneVhtbmx3Z0c?oc=5",
+      "published": "Mon, 07 Dec 2026 05:51:13 GMT",
+      "source": "Unmanned Systems Technology"
     },
     {
       "title": "Drone, meet bullet \u2014 companies develop new counter UAS capability | Business of Defense - Part 3 - Defense News",
@@ -32,10 +32,10 @@
       "source": "FedScoop"
     },
     {
-      "title": "Drone, meet bullet \u2014 companies develop new counter UAS capability | Business of Defense \u2013 Part 3 - Military Times",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb2ZqeGhWRmJheUl1REZlX2ZoMDlUZ0tqRXl5OHp0d0dXSFpONXNFYW10OW94RmJDbkFOWjVKWG5hZVI1YWVjN2xLTHpfTUZYMEtRUzh1Tl9hLVh3Ql9hOFMtNzBKN25mUzFuZm41UVpIb0kwNzVjLURXSWltNXFSR3FqQzFMbzlETmpRdUwwcDR0aDQ3dDkzaVJUcGZlVF9sZmhkaEV6YTlYR2VzUU5TMWdNaDlFUS1FS2s0eldXcWxVUklhQWN4bDZpZFpXclJhMEJz?oc=5",
-      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "source": "Military Times"
+      "title": "Elbit unveils Iron Hawk drone interceptor for mobile forces and site defense - Breaking Defense",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejdxTHhMOWNBSUoxdEd0SXlfd29VY2ltRXRNMU5Sdk1jOWFpQ1hQaWtBb1NZZlhaOGd6UFhXd1c3TDctOU5zSG01MVdkeXZ4c3ZNYlAxdHlYMlhGeUlvYlY3TnBPVVhhelh5V21qYkMwRUx5NFNWQlVsd2lDOTRFMlN1RmdzRG42S0plWE5WSG93dGptUVdPNkl2Qm1XQk1oZERLYmhMbEdnZGxwRVlweVd5VQ?oc=5",
+      "published": "Tue, 01 Dec 2026 14:02:46 GMT",
+      "source": "Breaking Defense"
     },
     {
       "title": "MatrixSpace Portable Counter-Drone Radar Now Available On the JIATF C-UAS Marketplace. - Dronelife",
@@ -44,22 +44,16 @@
       "source": "Dronelife"
     },
     {
-      "title": "Nation\u2019s drone defenses bolstered by new center - Virginia Tech News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMG5mREZZV09kRWhwcXktaHVUVlVZbFNmTVd3eDFCQzhSTThTWDZQRFM0U3MtaHJ2Y01zZXlFMm1jb01kMUZLbFhpYWJzbFptTi0xNmFSV014VHJNdVdyeEhCNVg0ZnNmT1JicXA5OEFWeGJ6VXNHZ2NreF9ZTDdqdFdpalNFR3d1c0FrNzlseVQtd0U?oc=5",
-      "published": "Fri, 28 Aug 2026 07:00:00 GMT",
-      "source": "Virginia Tech News"
+      "title": "Drone, meet bullet \u2014 companies develop new counter UAS capability | Business of Defense \u2013 Part 3 - Military Times",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb2ZqeGhWRmJheUl1REZlX2ZoMDlUZ0tqRXl5OHp0d0dXSFpONXNFYW10OW94RmJDbkFOWjVKWG5hZVI1YWVjN2xLTHpfTUZYMEtRUzh1Tl9hLVh3Ql9hOFMtNzBKN25mUzFuZm41UVpIb0kwNzVjLURXSWltNXFSR3FqQzFMbzlETmpRdUwwcDR0aDQ3dDkzaVJUcGZlVF9sZmhkaEV6YTlYR2VzUU5TMWdNaDlFUS1FS2s0eldXcWxVUklhQWN4bDZpZFpXclJhMEJz?oc=5",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "source": "Military Times"
     },
     {
       "title": "Expeditionary Wing Sharpens Counter-Small UAS Skills - U.S. Department of War (.gov)",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcUdTUThNeHQ1TDBqc3ZfRGNCLTN0Q1ljMmJZdGNSRjJNWDNKQnpnYnZJSFJRZ09fZ1dPZjlyRkdQdFRqZll6YWxPMU1UVXVPekVyX0hGS2hSODR5aGdfREllUEdJaDN1WHNuRUJubXNGSDJqblR0ZUI5ZC1BSW55WlNiSmowU2U5OC1VSkRRQk1iSHY4dlBnUHliWWdDM2FTY2NEWHFmSG5wSjZDUGhISkFIeko0Zw?oc=5",
       "published": "Thu, 19 Nov 2026 08:00:00 GMT",
       "source": "U.S. Department of War (.gov)"
-    },
-    {
-      "title": "Agencies agree to counter unauthorized drones without compromising civilian safety, under new MOU - DefenseScoop",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYThybm40WERSZHFPLWFkZE82NGh0eVNFQ05lSFFEdFVWNHl3RnE5MlNUUXhndmYzdHdDanlQQWsyQXVzU2dibnJLdGZNR2djX0lXaW53YjBhcjhTelJPTS1lTjRHWkcwMkUzUnpLancxNnZsbWZmNTJWU1JGQ2FhNlpzR2xRRnU4V1hsemJfVW9mYWJWd3VCMlpvSFg2VFc3WE9nU0Z3NEU5TlJxTVhDZmxwb2oyRUdyRDdBcThBNkVXNmdROVpqRTduTHBSUQ?oc=5",
-      "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-      "source": "DefenseScoop"
     },
     {
       "title": "Solar Defense integrates Tonbo Imaging\u2019s T-Rex sensor system into its Bhargavastra C-UAS system - Unmanned airspace",
@@ -74,18 +68,6 @@
       "source": "sUAS News"
     },
     {
-      "title": "Cornyn Introduces Bill to Spur Counter-Drone Defense Innovation - Senator Cornyn - Senator Cornyn (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV201cnJ3MmMyZVRfV2tPM1N6azhDOGk3S3FKUGtTbEVVVWtudG8yRDZCRXJiNGxEX3F6V0tFbHBrZXAxc2xjNkJjaDl1YU5HbFBMbDlJT0RXZGgxNzhhakFCNVRfZTdtbDI1YmRQaWlhRDRhb3NCT0Q5ZnZSSVdBN1FzNl8xekl3UmtLamNvZ3J0N1VmQzlDbG16bEFMU2Iz?oc=5",
-      "published": "Thu, 11 Jun 2026 07:00:00 GMT",
-      "source": "Senator Cornyn (.gov)"
-    },
-    {
-      "title": "Options to Counter Small Unmanned Aircraft Systems - Congressional Budget Office (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sa20xSlMwamQ4RjRpSXJuWG1iNVRXeXNfX28xTElGdklYZERHSGpEeVlNTWZNR3M5VFRrSFcwQk9lRXh0bkJnaGJYS3h4dw?oc=5",
-      "published": "Thu, 09 Jul 2026 07:00:00 GMT",
-      "source": "Congressional Budget Office (.gov)"
-    },
-    {
       "title": "Radar, proximity ammunition and interceptor drones: A new layered counter-UAS system - The Times of India",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNk5jZFIzLWxTRlJsMndsbEVkYUZ2cnlHa1VUOTkwZlpqaGNhNFU1Z1l0OWpRd0xBZ1pCWVR3VjdqMkcwWUN5TjlmVldnUWdSNGoyZWlTNXZnTmh0TEZvRDczdEhPR3EzV1NiTnlKVW9lM3ZSMmJoSUgwaHhWdlVUYVprdmEyZ29ncHJQUDI5WmVtVkFRaHJ5WUFLNEhmejQ1a2Z4cmFGWWVxWEdnWGZ4TnJiOXE1dXJHUTNrNGpkY0hJREpOZUJvNlFxSGpHVnZEVVpLbEcxNldtOFdMS09DQkhKaWY5UThVazA2NVN30gHzAUFVX3lxTE0taldqMENoWTFKRlRLSGJaMFhSUWxXVHVSOEt5Vnd3VEhhWVZBb2dqSXlqR1NJYWRaR05IcmNicngtZnVJSWdPSWtua2kwR3pLaDlKLXItWTUwQ2oxV0tlLS13OC03UXQxVGdyX056cVo3b0NtaHd5Q1BRck5PWHR5SmJGMEMtczhvWFRCTDhSNzk3Q2Nwa0Z2RDduYV9YdGZDWDlOa0F1SXBWX1pRcmhWZmJrVHNvbmRNZXRycjNJZFdyNzZwTXhBWFhJbWpWS0hBazhSMm02Vk10RlZQWW12RmZVUkE2MVFXcF9feG1mYThocw?oc=5",
       "published": "Sat, 05 Dec 2026 05:53:00 GMT",
@@ -98,16 +80,28 @@
       "source": "uasweekly.com"
     },
     {
-      "title": "Pentagon\u2019s counter-drone group to add defenses to 46 U.S. sites, director says - Aerospace America",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ1VpQjd6bDFtVW1KS01ZRF9aTjBDeU9aLXpKcUE0WXd2dElOQTY4dVBvbDN4N1k0SVIxSWpaQ0UzWUhuN3lWX2hLMGlsbXRGMHVUNkYycGJZUGJoT09MVlRxWVFDOUoxcU1SNWl2cDV2Z2c5Ym02REVNMkpWcndTVW1qQ2NwOXlTMS1DdEVmV21DM2owdkNFUU9hNF8tQ0VIVmNEam5sa1RXbXZlaWhMVkNwamt3QQ?oc=5",
-      "published": "Wed, 12 Aug 2026 07:00:00 GMT",
-      "source": "Aerospace America"
+      "title": "NATO\u2019s $40 Billion Counter-Drone Imperative - Defense Security Monitor",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS3FDWGJnUXEzNGZ5emJLR0c1c2lUWnNGS0xLQkVTOWdMaFlzRnJ0dEVKUlZ2VDFqcDBqbDVwU1g5T3JVcHZBYXZBc0gtblV6NS1LRHJNUG1lR1cxMTc0Z19rNWQ1akZuTHNNeW1SdFV3cnlJcHRQX3ViT2N3dmdpZFJ0RUhrTHNveEtuQU5hMDN0aHdNeXc?oc=5",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "source": "Defense Security Monitor"
     },
     {
-      "title": "DHS begins $1.5B spending spree on drone defense - FedScoop",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PQzVfakozTmxSay11NkVLYk9BWklmOF9qd1pYcTNCVWZ2cmhVaktqc2JtQnJpbms1Yko1THhFRnkyOWN4c2VTVjJuTUgySEV3QTZLOFBnRERaYkxBVkpVZldma2xPVWFUTG5EVEFR?oc=5",
-      "published": "Tue, 04 Aug 2026 07:00:00 GMT",
-      "source": "FedScoop"
+      "title": "Agencies agree to counter unauthorized drones without compromising civilian safety, under new MOU - DefenseScoop",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYThybm40WERSZHFPLWFkZE82NGh0eVNFQ05lSFFEdFVWNHl3RnE5MlNUUXhndmYzdHdDanlQQWsyQXVzU2dibnJLdGZNR2djX0lXaW53YjBhcjhTelJPTS1lTjRHWkcwMkUzUnpLancxNnZsbWZmNTJWU1JGQ2FhNlpzR2xRRnU4V1hsemJfVW9mYWJWd3VCMlpvSFg2VFc3WE9nU0Z3NEU5TlJxTVhDZmxwb2oyRUdyRDdBcThBNkVXNmdROVpqRTduTHBSUQ?oc=5",
+      "published": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "source": "DefenseScoop"
+    },
+    {
+      "title": "Pentagon Selects Seven Counter-Drone Laser Systems for Live-Fire Competition - Dronelife",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11OTV6R3lfSjh2RXBDODNCM3k1Rzktb0pDMXp3SHpTaFJVcU5FZGdUMElYUTZycFkxSkREVl9ORGliQzA1SlItNEtYcFQ0Z1BiZlNrRjgwTFliR0JtZm5TMkh2NF95cUJiX0Q2RWdOeHpxYWlib2k1Vno1TTNMSHc?oc=5",
+      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "source": "Dronelife"
+    },
+    {
+      "title": "Pentagon IDs companies and systems that will participate in high-energy laser \u2018shoot-off\u2019 with eye toward quick purchase orders - DefenseScoop",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalFHOE9ISHM1NGphOFp5M2Z5N0J0Vjg0NGJmNU54akVZQ3N1N2V2eWMwYXllZ1ozY2EyVnFzNGxnUUgyVm9jVWVHLWg0THhJc1RrQlhRV0FwM1ZUdmFVaHI1ZExfejVldGpRQUhwdlA3NHVNRXZ4dGVxaUs4T1pKalNSb0s?oc=5",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "source": "DefenseScoop"
     },
     {
       "title": "Counter-UAS task force turns to Intelligence Community for input on real-world threat assessments - DefenseScoop",
@@ -116,10 +110,16 @@
       "source": "DefenseScoop"
     },
     {
-      "title": "Media Advisory: Virginia Tech opens new Counter-UAS Testing and Research Center to develop drone defense capability for the U.S. Army and civilian infrastructure - Virginia Tech News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaUFXRDdGdElYeTFsUFF6U1llODIxOUExWUFab3VuN0pDTjctUXJTNEVoN0ZRVzhfNDM4ZEtYQmJNaUlkTElFQVZHQUxmR3NxcUhQMVpETHlma29sZEdPdDQzYVRhMUtfbl9DcnNaY1B3aVJXYXIwNHg2R3Y1THNTWGJVcExpY2prUzExWEFNclBfbEVId1ZnNHVCR01MSkdGTjhSZFRFcGxZTGZqS1E?oc=5",
-      "published": "Wed, 19 Aug 2026 07:00:00 GMT",
-      "source": "Virginia Tech News"
+      "title": "Colombia races for counter-drone tech as militant groups embrace drones as frontline weapons - Breaking Defense",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTHdPSXhsUjZWQ1NreU92VjY3cGpldXFNYUxQTU83Wkk1Sk5oVHJhdFdDSkl6WWFkVmFreC03MWFFcW5jTkswMzh6MkdsbHBLRU1lUV9LeDN2b2VtaUtEZl9rN2JHNS1hRUZONmxLZTFaRE1aMGp1LW5CaUlCdzNGVE1hMzdKVVYwanFkSzJzSHllNmZqaVdvZDZWdzRoMGlfR0ZZWUhjNjJqQnp4RUdlc2hsS2RGZG13OEtJN0hrVFRpUTloc2N3ag?oc=5",
+      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "source": "Breaking Defense"
+    },
+    {
+      "title": "Hegseth issues \u2018corrected copy\u2019 of recently unveiled counter-drone guidance - DefenseScoop",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmd0Z3BYZi1rdVhaZkphcmV4aUZrOG9ZN0ppT3Z6V0lscTUzcURKSi1sTGd4QkhlRndVQkV1NURWZ3BQTjFoaHlIbmYydUZudElReUFPWXRueG4zaVZkaEFjZ2JBb1VvTldKWHJSejROMW5KRnRJdHo3V1RTUlM3UzlUdnR6eUlzOXBrTlM5WUpWZEFqUktLREhMX0tmM1E0SUZnRkptQW5ETWYzVHZr?oc=5",
+      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "source": "DefenseScoop"
     }
   ]
 }
