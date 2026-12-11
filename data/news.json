@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-10T19:29:51.476543",
+  "last_updated": "2026-12-11T09:50:24.165883",
   "articles": [
-    {
-      "title": "AeroNous wins NIS 37 million Israeli Ministry of Defense counter-drone order - Unmanned airspace",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVnpNY1ZOY1BfUW51cWtybi14WU9UOWpaZFBIdFBFRExoaGhVMFc4eFZIQWIyYUFua3hnU2RROS1BZ2ltdmpwTXJ1N2FNbklZOW5qMHhFQmt6QTE3VHU3QW1CS1haRDB1cHBPbzVKWFZMWHhud2lBaTFwVEJGVDMxUl9McWVjNVRHVVdNcDY3cGktZ1hPS1c2YUprREI5WkZDSXE0NjBiYjFKVl9hTDhFV3RmUkV0S1REQ1FsNE5ZQWVlMVF4cU00b2VJTlNBSmMzcTBFXzVRSEx5UzRZ?oc=5",
-      "published": "Thu, 10 Dec 2026 14:09:59 GMT",
-      "source": "Unmanned airspace"
-    },
     {
       "title": "Who Stops a Drone? The Missing Architecture of America\u2019s Counter-UAS Strategy - Lawfare",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQajVxSk4zdF84RWZTZkVRTEVJVmhWT19aRUJTdFBTUEF6WTBXN25YTkhQelRlQ0FlTW1JTEg2LTc2eTdkSVlCLWVreHNpdUk0Z19MUVpnUndCY1ZKOVlrLXZFckFTSTRFbjJBV19pWWxwQ2dsYTlIX3NBTUZhdWxLTmVCT3FhbE5RSFppb0ZfQnROaFFxam5NQkduUzdmUzUzMkcxSTg3cHlReUFhaWtSdnVTN1g?oc=5",
@@ -20,16 +14,22 @@
       "source": "National Defense Magazine"
     },
     {
-      "title": "BEL Anti-Drone Systems: NADS and D4 Explained - Envanter Medya",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE00dmJLTlI5UXpzNzdxbzh3dmo4RE1ic1RiX1RfWjRrRGZFXzQ0NnZKTlJzMHdLaXB4cER4UENQOWZXQVVmbDNBalFhengwRWk3azF1dDFDNkI3THJNOEdkamloUVV3T1AwTTN1azY3Z3dJUQ?oc=5",
-      "published": "Thu, 10 Dec 2026 15:52:00 GMT",
-      "source": "Envanter Medya"
+      "title": "AeroNous wins NIS 37 million Israeli Ministry of Defense counter-drone order - Unmanned airspace",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVnpNY1ZOY1BfUW51cWtybi14WU9UOWpaZFBIdFBFRExoaGhVMFc4eFZIQWIyYUFua3hnU2RROS1BZ2ltdmpwTXJ1N2FNbklZOW5qMHhFQmt6QTE3VHU3QW1CS1haRDB1cHBPbzVKWFZMWHhud2lBaTFwVEJGVDMxUl9McWVjNVRHVVdNcDY3cGktZ1hPS1c2YUprREI5WkZDSXE0NjBiYjFKVl9hTDhFV3RmUkV0S1REQ1FsNE5ZQWVlMVF4cU00b2VJTlNBSmMzcTBFXzVRSEx5UzRZ?oc=5",
+      "published": "Thu, 10 Dec 2026 14:09:59 GMT",
+      "source": "Unmanned airspace"
     },
     {
       "title": "PERSPECTIVE: America Needs a National Counter-UAS Strategy to Keep Pace With Evolving Drone Threats - Homeland Security Today",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUElQM2V5UWVrRWhodTI0aE1RZG9FZVIxbTUxV3hsemRtUHRwQ3lVNjBZSzlCOFZObXdCdGtTRkpEZE1MLWY4X2NST2gtTVNGZ0NqZXlBamdJY2pIT1hRR01KOVVhQzJtanJrbkRlUG0yR0tEeFVuM0xGcXZnbDlGOFFYNkNVUEx3U2pBYjVwY25YdXRndXo0MHhfbjBtSnQ4dlhKeTAtZW5UVUF2UDRWZGl3QlNvT0RvcFpUb1NlZUdMZVlEbmhvNDdrYnpSajd0NkI3WEpnQ29MYTJ0LS1SbEg4WmdxVmltanZQYWtRUVhRVGM?oc=5",
       "published": "Tue, 08 Dec 2026 16:15:37 GMT",
       "source": "Homeland Security Today"
+    },
+    {
+      "title": "BEL Anti-Drone Systems: NADS and D4 Explained - Envanter Medya",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE00dmJLTlI5UXpzNzdxbzh3dmo4RE1ic1RiX1RfWjRrRGZFXzQ0NnZKTlJzMHdLaXB4cER4UENQOWZXQVVmbDNBalFhengwRWk3azF1dDFDNkI3THJNOEdkamloUVV3T1AwTTN1azY3Z3dJUQ?oc=5",
+      "published": "Thu, 10 Dec 2026 15:52:00 GMT",
+      "source": "Envanter Medya"
     },
     {
       "title": "US Army Awards L3Harris $500M IDIQ Counter-UAS Contract - L3Harris\u00ae Fast. Forward.",
@@ -44,34 +44,22 @@
       "source": "TWZ"
     },
     {
-      "title": "Drone, meet bullet \u2014 companies develop new counter UAS capability | Business of Defense \u2013 Part 3 - C4ISRNet",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXJLZUtkQ1pCdnRRaGp1Zk11NHBDT1RVbW55STRpSjY1UHp4cmgzbUdzVjd5RnIxZm9Idm00a25aVVdlbzlzcWI5bjl0cXF0enEtUEc1YW9jQUdBU0RiZTlBS2Z3VlByclNjVGlUS29sdGg0dzVmMVdYdkpVaERnRWJzY01PaVJNSUpPYzZxcUdvVDVnM1UwOUd0eWdyU2w0OWotcURYR1UxTkc5Tk4yMHlFREg3S1ZWRk9pVTlpTmszUzZ4eklLS0xjNXlrdw?oc=5",
-      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "source": "C4ISRNet"
-    },
-    {
-      "title": "L3Harris Wins $500M Army Counter-Drone Sensor Contract - Israel Defense",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83WkVaeE1zdms4OEJGRkRJOGRHNGtKTk8ycnBXLUZKS0I0MlNid05UakI4UFlDT2h5c09tQzdEUVphaEZjZzNVbW1DX2hRM2JLS2c0ZnAydXE?oc=5",
-      "published": "Thu, 10 Dec 2026 13:00:00 GMT",
-      "source": "Israel Defense"
-    },
-    {
-      "title": "Drone, meet bullet \u2014 companies develop new counter UAS capability | Business of Defense - Part 3 - Defense News",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd3NBZDFCVjFGVUoyc2NDdWpuUHRYTGdLVGJXOXlGbDNmU0NzbHc0b2htYjlKV1lJZGhGc1U4SWtFWHI0RHdFWDZRRW9SZGVmSkpkdlFlR0tpOXd2OHlYanM0LUcxMmFhb1Vxc2l6U1Y0Vl9pMmFXOWpzN2JnWG5TOXRLc0xEaEo4ZkNkbC0yU1Q2dzJ4b3lFVDR5a2hFdkhpbEtlNnMxOFlRNmx1UklKcnNWVmpTT2I4cjBrNWRQSDU3R2pGQzJlVmliU2hiUHZn?oc=5",
-      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "source": "Defense News"
-    },
-    {
       "title": "L3Harris Wins Up to $500M Army Deal for Domestic Shield Drone Defense - DroneXL",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUhob1hEOGh4dkc1RDVITEhuSkJwY0t4RTQ3eHZFWjk5YVR1NlJkQXU1TlFGaHFTeEdjUVRWRDgtRXBSTXZHTUVIYktiMHN6eXQzTFdkb1JBWkJTSGYtcFJlV2ZmeDRMNjB6Tm5zNmVpUWc2VTV3S2YxbG5STXRHdmpsank2QVpaZTFLQUUyQ0dzTVJCTVNocHh3?oc=5",
       "published": "Tue, 08 Dec 2026 11:37:00 GMT",
       "source": "DroneXL"
     },
     {
-      "title": "Autonomous Net-Based Counter-Drone System Achieves 100% Interception Rate in Live Trials - Unmanned Systems Technology",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMllmSXZ6RTIzZF80Wm5kZHI3aG9vcWZ5MlAzMWtzRHBlUVN0TGhrWjFCZzZwOXZOTUdpMGtOQXJES3prSXBZUlZfSVdaQVBFM0gzVVJWcE9vOHM1NlJwM2FPR0JwXzI1S0JCMGJubWZTdmtFMm5JR3R4U08yMG1HbWE1Vlh3cklYc0pOMEU5MHQxTDFjNmx4MHJXRWdrN2tHSVRYMGlXSUtUZGFZb1RtN3VMX3ZERXZHTnRHYnNDVGt0Q19hYW5BSVNDYWtNcmdXanBLMQ?oc=5",
-      "published": "Wed, 09 Dec 2026 06:47:40 GMT",
-      "source": "Unmanned Systems Technology"
+      "title": "Drone, meet bullet \u2014 companies develop new counter UAS capability | Business of Defense \u2013 Part 3 - C4ISRNet",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXJLZUtkQ1pCdnRRaGp1Zk11NHBDT1RVbW55STRpSjY1UHp4cmgzbUdzVjd5RnIxZm9Idm00a25aVVdlbzlzcWI5bjl0cXF0enEtUEc1YW9jQUdBU0RiZTlBS2Z3VlByclNjVGlUS29sdGg0dzVmMVdYdkpVaERnRWJzY01PaVJNSUpPYzZxcUdvVDVnM1UwOUd0eWdyU2w0OWotcURYR1UxTkc5Tk4yMHlFREg3S1ZWRk9pVTlpTmszUzZ4eklLS0xjNXlrdw?oc=5",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "source": "C4ISRNet"
+    },
+    {
+      "title": "Drone, meet bullet \u2014 companies develop new counter UAS capability | Business of Defense - Part 3 - Defense News",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd3NBZDFCVjFGVUoyc2NDdWpuUHRYTGdLVGJXOXlGbDNmU0NzbHc0b2htYjlKV1lJZGhGc1U4SWtFWHI0RHdFWDZRRW9SZGVmSkpkdlFlR0tpOXd2OHlYanM0LUcxMmFhb1Vxc2l6U1Y0Vl9pMmFXOWpzN2JnWG5TOXRLc0xEaEo4ZkNkbC0yU1Q2dzJ4b3lFVDR5a2hFdkhpbEtlNnMxOFlRNmx1UklKcnNWVmpTT2I4cjBrNWRQSDU3R2pGQzJlVmliU2hiUHZn?oc=5",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "source": "Defense News"
     },
     {
       "title": "MatrixSpace Portable Counter-Drone Radar Now Available On the JIATF C-UAS Marketplace. - Dronelife",
@@ -92,21 +80,21 @@
       "source": "Army.mil"
     },
     {
-      "title": "Saab, Ukraine\u2019s NOCTIS team up on counter-UAS - Defensehere",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Lc2lqRHVHRE8zVjNRN2FHbUZFWlpzZDZBUU1WVWVUVmFuSUJ0eElLaE9aLUludjNyRTdqZVlDVkhaV2hqOHdfbWd5X09HVXY5WHl1MU44c1dxQzRiaGVNVkpEdzhYVVJLRTdmeFc3VmlxODA0cm5FdW4zMA?oc=5",
-      "published": "Tue, 08 Dec 2026 21:00:22 GMT",
-      "source": "Defensehere"
-    },
-    {
       "title": "Drone, meet bullet \u2014 companies develop new counter UAS capability | Business of Defense \u2013 Part 3 - Military Times",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb2ZqeGhWRmJheUl1REZlX2ZoMDlUZ0tqRXl5OHp0d0dXSFpONXNFYW10OW94RmJDbkFOWjVKWG5hZVI1YWVjN2xLTHpfTUZYMEtRUzh1Tl9hLVh3Ql9hOFMtNzBKN25mUzFuZm41UVpIb0kwNzVjLURXSWltNXFSR3FqQzFMbzlETmpRdUwwcDR0aDQ3dDkzaVJUcGZlVF9sZmhkaEV6YTlYR2VzUU5TMWdNaDlFUS1FS2s0eldXcWxVUklhQWN4bDZpZFpXclJhMEJz?oc=5",
       "published": "Mon, 16 Nov 2026 08:00:00 GMT",
       "source": "Military Times"
     },
     {
-      "title": "Colombia races for counter-drone tech as militant groups embrace drones as frontline weapons - Breaking Defense",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTHdPSXhsUjZWQ1NreU92VjY3cGpldXFNYUxQTU83Wkk1Sk5oVHJhdFdDSkl6WWFkVmFreC03MWFFcW5jTkswMzh6MkdsbHBLRU1lUV9LeDN2b2VtaUtEZl9rN2JHNS1hRUZONmxLZTFaRE1aMGp1LW5CaUlCdzNGVE1hMzdKVVYwanFkSzJzSHllNmZqaVdvZDZWdzRoMGlfR0ZZWUhjNjJqQnp4RUdlc2hsS2RGZG13OEtJN0hrVFRpUTloc2N3ag?oc=5",
-      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "title": "Saab, Ukraine\u2019s NOCTIS team up on counter-UAS - Defensehere",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Lc2lqRHVHRE8zVjNRN2FHbUZFWlpzZDZBUU1WVWVUVmFuSUJ0eElLaE9aLUludjNyRTdqZVlDVkhaV2hqOHdfbWd5X09HVXY5WHl1MU44c1dxQzRiaGVNVkpEdzhYVVJLRTdmeFc3VmlxODA0cm5FdW4zMA?oc=5",
+      "published": "Tue, 08 Dec 2026 21:00:22 GMT",
+      "source": "Defensehere"
+    },
+    {
+      "title": "Elbit unveils Iron Hawk drone interceptor for mobile forces and site defense - Breaking Defense",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejdxTHhMOWNBSUoxdEd0SXlfd29VY2ltRXRNMU5Sdk1jOWFpQ1hQaWtBb1NZZlhaOGd6UFhXd1c3TDctOU5zSG01MVdkeXZ4c3ZNYlAxdHlYMlhGeUlvYlY3TnBPVVhhelh5V21qYkMwRUx5NFNWQlVsd2lDOTRFMlN1RmdzRG42S0plWE5WSG93dGptUVdPNkl2Qm1XQk1oZERLYmhMbEdnZGxwRVlweVd5VQ?oc=5",
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
       "source": "Breaking Defense"
     },
     {
@@ -116,9 +104,21 @@
       "source": "uasweekly.com"
     },
     {
-      "title": "Elbit unveils Iron Hawk drone interceptor for mobile forces and site defense - Breaking Defense",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejdxTHhMOWNBSUoxdEd0SXlfd29VY2ltRXRNMU5Sdk1jOWFpQ1hQaWtBb1NZZlhaOGd6UFhXd1c3TDctOU5zSG01MVdkeXZ4c3ZNYlAxdHlYMlhGeUlvYlY3TnBPVVhhelh5V21qYkMwRUx5NFNWQlVsd2lDOTRFMlN1RmdzRG42S0plWE5WSG93dGptUVdPNkl2Qm1XQk1oZERLYmhMbEdnZGxwRVlweVd5VQ?oc=5",
-      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "title": "Drone, meet bullet \u2014 companies develop new counter UAS capability | Business of Defense \u2013 Part 3 - Marine Corps Times",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU1ZGZXV1NDdiSnVXY0tNWXlSM1FZTjNSYUYzOHpRQWdPSXI1dl9vcFRfU3FWcmVDNEFHU2xHRFg0RHJ6WHdtNUJtdXlEUnJhakszQ2s0bDJFMzQ0bjlPZFNnMEJzRTU5QjhKZHF3VzdnTlJfTmpKRVZUTWVhZWJXd2JsQ3V1TDdDb1I3S010R3pfMEFqYTYzeVVqUGRDNmRQVlNXX01RZzJycF9wNEIyMkM2YUw5N1V1WFZnS3NZbHhsRGhSazRrVUMxN202SXY3Tlk1ajdkbw?oc=5",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "source": "Marine Corps Times"
+    },
+    {
+      "title": "What FPV Attack Profiles Reveal About Close-Range Drone Defense - Unmanned Systems Technology",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdVRmSE0zRi02aGNveFJWTlBTYU1UUTBSNGtCV3J0S3hIbUxlQ2RPaTdsNmpZS1c4VU05NXhHTEdjZG1STjI2Y0RydHg3bnVRYXVqbnN3S244ejY5bHozSHhrZi05TklvSTBCWml6eHg0M21aZ210UVRHZjRRTlc5cHVvN0dkcVdNaWU2X0ZBNHBCcnRKcXdPYkFMS3BpYUdTWHMyYm5oQ2V5NUxneVhtbmx3Z0c?oc=5",
+      "published": "Mon, 07 Dec 2026 05:51:13 GMT",
+      "source": "Unmanned Systems Technology"
+    },
+    {
+      "title": "Colombia races for counter-drone tech as militant groups embrace drones as frontline weapons - Breaking Defense",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTHdPSXhsUjZWQ1NreU92VjY3cGpldXFNYUxQTU83Wkk1Sk5oVHJhdFdDSkl6WWFkVmFreC03MWFFcW5jTkswMzh6MkdsbHBLRU1lUV9LeDN2b2VtaUtEZl9rN2JHNS1hRUZONmxLZTFaRE1aMGp1LW5CaUlCdzNGVE1hMzdKVVYwanFkSzJzSHllNmZqaVdvZDZWdzRoMGlfR0ZZWUhjNjJqQnp4RUdlc2hsS2RGZG13OEtJN0hrVFRpUTloc2N3ag?oc=5",
+      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
       "source": "Breaking Defense"
     }
   ]
