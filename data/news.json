@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T03:41:43.786546",
+  "last_updated": "2026-12-23T10:57:43.665897",
   "articles": [
     {
       "title": "JIATF-401 Publishes Counter-Drone Fundamentals Handbook to Accelerate Joint Force Learning - U.S. Department of War (.gov)",
@@ -14,16 +14,16 @@
       "source": "DefenseScoop"
     },
     {
-      "title": "Pentagon Drone Defense Handbook Says Attackers Still Have the Edge - DroneXL",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQODRHSDZvdThpa3hNQklQbmdPOVJ4Q0N6WjM4bVJBUTQ4Yl8tUTBod2xqUmJiWTI1UThBUG9ySXQ3NlJCcmE5WkRTZHVfUVlxeENQejZtUVpGQUlEY29VbjRlWC1pQkpTNDRHX3NkWHBtaDZfeTBFcnM0VklXNnk1cldn?oc=5",
-      "published": "Tue, 22 Dec 2026 20:58:00 GMT",
-      "source": "DroneXL"
-    },
-    {
       "title": "Denmark fields BLAZE autonomous interceptor on mobile counter-drone vehicles - Defense and Munitions",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcUc1c2J1a2MyYVJLWmRJTkZtMHVibDdyTTBpU2JYZlV5T1VOcl9NYnkyQTBvR1hiWWVrQ3Q4RGpBV2owNVhZQXhsOU9Na2NreDFjcm9MOVNUTFZoeTJBWmVjLWJFaG1wbFBPd3dGc2lQY3VGTDA2NkpGUk5wOElLUXMzMUN6MHJaLWZnaUJnOFNGZHVpVVlwVFRjemdhQjZCdE1JNFY0UWNZdHh5ZzJ2R3hJb2VmblBsRUE?oc=5",
       "published": "Mon, 21 Dec 2026 07:30:00 GMT",
       "source": "Defense and Munitions"
+    },
+    {
+      "title": "Pentagon Drone Defense Handbook Says Attackers Still Have the Edge - DroneXL",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQODRHSDZvdThpa3hNQklQbmdPOVJ4Q0N6WjM4bVJBUTQ4Yl8tUTBod2xqUmJiWTI1UThBUG9ySXQ3NlJCcmE5WkRTZHVfUVlxeENQejZtUVpGQUlEY29VbjRlWC1pQkpTNDRHX3NkWHBtaDZfeTBFcnM0VklXNnk1cldn?oc=5",
+      "published": "Tue, 22 Dec 2026 20:58:00 GMT",
+      "source": "DroneXL"
     },
     {
       "title": "Israeli drone defense firm wins $200M US military counter-UAS contract - The Jerusalem Post",
@@ -62,6 +62,12 @@
       "source": "Homeland Security Today"
     },
     {
+      "title": "Lockheed Martin, Drone Round to Pair Live-Fire Counter-Drone Ammunition With SIMRES Training - Inside Unmanned Systems",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0xLSHozZEdtVWVKdXliTzExcWlueHVza3ZvSFo0WE1PR254SWNQMXFfcV9iY3JKd3E5amotLUM5VG1yRmoxYkVIa0ZZWVpjNlFlbmRYOVVwb1JhcVlNdGlJT28zZ0NGN0dERDdKV1BWcHFoS0tKRlJMNS1peFpuTVBfM0lmSU9YbzhBbXlieHRrRENnbmpsQ1lwRDd0LUxOOE84R1RNR3FVbGxCdm1RUzA1LWRyZ2o5bDZrRFdsamRsLS1J?oc=5",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "source": "Inside Unmanned Systems"
+    },
+    {
       "title": "Motorola Solutions Strengthens U.S. Military Airspace Defense with up to $200 Million Counter-Drone Award - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1lSM1NxSEVWSUVaZ0RkLWNfcEhEc2FOclRFSHBfazU3OWhYSnA3emtuVDhTRDU1S1puVHVLcmVYZWtsVkliZm5vbjNTWjZ0WGluRTQxZXVXVUN6RjR1MXpZbUE4bUxXWmVkcUVWU05FTmZ2ZUh4RmRRd2d2cGE0bGx3aEQzUVNBWUdVbFRuS0x6eE9VOGxvQmJNSXVnX3R5LTBZdkE3V1dud25uaGpKSS1namNHWW1PQmdObjFyVQ?oc=5",
       "published": "Wed, 16 Dec 2026 19:31:00 GMT",
@@ -74,34 +80,28 @@
       "source": "Morningstar"
     },
     {
-      "title": "Lockheed Martin, Drone Round to Pair Live-Fire Counter-Drone Ammunition With SIMRES Training - Inside Unmanned Systems",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0xLSHozZEdtVWVKdXliTzExcWlueHVza3ZvSFo0WE1PR254SWNQMXFfcV9iY3JKd3E5amotLUM5VG1yRmoxYkVIa0ZZWVpjNlFlbmRYOVVwb1JhcVlNdGlJT28zZ0NGN0dERDdKV1BWcHFoS0tKRlJMNS1peFpuTVBfM0lmSU9YbzhBbXlieHRrRENnbmpsQ1lwRDd0LUxOOE84R1RNR3FVbGxCdm1RUzA1LWRyZ2o5bDZrRFdsamRsLS1J?oc=5",
-      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "source": "Inside Unmanned Systems"
-    },
-    {
       "title": "DroneShield Delivers Counter-UAS Capability to U.S. Air Forces Central - sUAS News",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbHFkYWlwam1kSGNmenp5Qm0yWWhEQkNBWTdWRS1uU2pseG53cWY1c0swLWM0N3VIS1JvTFdkeHJPVVRPZ3M1YzVEQVlxdW96OXg4cncySmxjVWw1VFVHY09zUldNRTA2N2xIZHUxWlc1Z0NvcXRRS29OSVBQd1RmRk41MTh4ZlV6eFhVZG5mNjIwTnltOXZNM2cySEd1d1loOGpMXzdB?oc=5",
       "published": "Tue, 15 Dec 2026 05:22:25 GMT",
       "source": "sUAS News"
     },
     {
-      "title": "LPTH Stock Rises Overnight: Retail Cheers LightPath\u2019s Record Counter-Drone Defense Deal \u2013 \u2018Type Of Orders We Like To See\u2019 - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaGJ3UmtvQ3BLdjU4UmwwZDF0Qm45ejlPaEROUUhoX3Q2M09YQkFqZERLa3c0Q1NQZklma2lrUHpMY1lxYlBLM3haX0tienM5VjctelJ0OU1XN2x0Sm5LbFduRGVxTFMxS19kSWNHZnI4bVZPNzMtRG9kUER6MHB6MHFwODRmbXFUYjdBNkxPaEdzVVNUSUhhb2doaEZwZUU?oc=5",
-      "published": "Wed, 16 Dec 2026 04:37:00 GMT",
-      "source": "Yahoo Finance"
+      "title": "US Army Awards L3Harris $500M IDIQ Counter-UAS Contract - L3Harris\u00ae Fast. Forward.",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbmp1NkJoOHIyeFRDaUo4bDEyTVdQc083TkZSU28zSndKVUdId3llLS1UZ2c5S2lIc01ma1hvckE0dHJXaFVTTjZBbTU3UGluNlhoWkhjY1puY3NpQmQ5djJZOXhVYklxenZYR0c2WmV6dWtDSXlrcTJIY3Z4d0p2WktqeDhxQVlma0phTUtNOHp2OGZndm52aTJtaEE3M0VaZlhIeVBhcV9aWGtzUW1Z?oc=5",
+      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "source": "L3Harris\u00ae Fast. Forward."
+    },
+    {
+      "title": "DoW Accelerates Army Counter-Drone Capabilities - Army.mil",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMlRPdEJGNVZ4SVVHaTJieWxJNTNJSkcydDVTZTdPeHRKRllHb0VRRmRQNTdtMnFHcF9qODUzSV9temZhZjhURV9BT3Z4UlZGNjkzaUlDdmxLaFZ0cUhIZy1xM2k1TzZzbTVPdG1SRTNocURNaXBlZXlWREV3M3d1YzRZdS1nSV9JeHVr0gGQAUFVX3lxTE55NXN1dnk1UHNfRE1rb0RBcXdPM1pKdFY0MzM0ZGxWeWR2OHRyemVnZmh3SVZIYzFqcHZEM0VXbkRGU1ZPQ2NGU1hYMUIyblNPQ21yWU5TY1d1dUtzMTJ6QjgxOE5hSnUycnhJZHZmREhnZ0czeC04a1k2dGk1SkVzT3BHcTA0R3JuNTJjR2NvWA?oc=5",
+      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "source": "Army.mil"
     },
     {
       "title": "Arbe Robotics launches Alerion C-UAS radar for counter-drone defense - scanx.trade",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM1ZnSE5zRnk1ZHd6U2gyUW9TMEJjcXdDQ29WRWo4YlVYb1hyYThhakxGRW9NT3BUZTVITHEyM3NIZDVFZ2RTQ24tUE8wZ3VkWU1idmdYNGVIS2pERzlMd1hJU2pzLVAxLTBPNUNiUWZFQUcyNnM0bjFrMmFuNm9vVmdNRGJHSUJRTk9wS2FqdlV2VzZXRDlOM242ekFxS05yZ2xEVFhqT0dfNm9mTURUVmgwdEJuVnJLdExRWE53?oc=5",
       "published": "Fri, 18 Dec 2026 07:01:30 GMT",
       "source": "scanx.trade"
-    },
-    {
-      "title": "US Army Awards L3Harris $500M IDIQ Counter-UAS Contract - L3Harris\u00ae Fast. Forward.",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbmp1NkJoOHIyeFRDaUo4bDEyTVdQc083TkZSU28zSndKVUdId3llLS1UZ2c5S2lIc01ma1hvckE0dHJXaFVTTjZBbTU3UGluNlhoWkhjY1puY3NpQmQ5djJZOXhVYklxenZYR0c2WmV6dWtDSXlrcTJIY3Z4d0p2WktqeDhxQVlma0phTUtNOHp2OGZndm52aTJtaEE3M0VaZlhIeVBhcV9aWGtzUW1Z?oc=5",
-      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "source": "L3Harris\u00ae Fast. Forward."
     },
     {
       "title": "KDEX NEWS: Two South Korean Primes Debut Counter-UAS Solutions - National Defense Magazine",
