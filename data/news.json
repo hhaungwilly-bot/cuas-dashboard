@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T17:48:47.214864",
+  "last_updated": "2026-12-23T22:18:07.908522",
   "articles": [
     {
       "title": "JIATF-401 Publishes Counter-Drone Fundamentals Handbook to Accelerate Joint Force Learning - U.S. Department of War (.gov)",
@@ -32,12 +32,6 @@
       "source": "StreetInsider"
     },
     {
-      "title": "Pentagon Drone Defense Handbook Says Attackers Still Have the Edge - DroneXL",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQODRHSDZvdThpa3hNQklQbmdPOVJ4Q0N6WjM4bVJBUTQ4Yl8tUTBod2xqUmJiWTI1UThBUG9ySXQ3NlJCcmE5WkRTZHVfUVlxeENQejZtUVpGQUlEY29VbjRlWC1pQkpTNDRHX3NkWHBtaDZfeTBFcnM0VklXNnk1cldn?oc=5",
-      "published": "Tue, 22 Dec 2026 20:58:00 GMT",
-      "source": "DroneXL"
-    },
-    {
       "title": "Who Stops a Drone? The Missing Architecture of America\u2019s Counter-UAS Strategy - Lawfare",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQajVxSk4zdF84RWZTZkVRTEVJVmhWT19aRUJTdFBTUEF6WTBXN25YTkhQelRlQ0FlTW1JTEg2LTc2eTdkSVlCLWVreHNpdUk0Z19MUVpnUndCY1ZKOVlrLXZFckFTSTRFbjJBV19pWWxwQ2dsYTlIX3NBTUZhdWxLTmVCT3FhbE5RSFppb0ZfQnROaFFxam5NQkduUzdmUzUzMkcxSTg3cHlReUFhaWtSdnVTN1g?oc=5",
       "published": "Wed, 09 Dec 2026 08:00:00 GMT",
@@ -48,6 +42,12 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0xuTGlBOTl2bVZmbGJkNExkQTVDbmVqMDBCMGdidFNXSHdxRU55MkNxSTBWT20wWDJId214Zm1BY0VDc1ozQnlGRDgyRkE2dGtVN3dWMXN4Q0sxSkhBVzR0NHZzSHoweDI3dGZTc2VUbnczZ1ZTZEhBbnZERjB5Vy1Pa016cjhydWR0LU1uQQ?oc=5",
       "published": "Fri, 18 Dec 2026 10:26:30 GMT",
       "source": "GovCon Wire"
+    },
+    {
+      "title": "Pentagon Drone Defense Handbook Says Attackers Still Have the Edge - DroneXL",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQODRHSDZvdThpa3hNQklQbmdPOVJ4Q0N6WjM4bVJBUTQ4Yl8tUTBod2xqUmJiWTI1UThBUG9ySXQ3NlJCcmE5WkRTZHVfUVlxeENQejZtUVpGQUlEY29VbjRlWC1pQkpTNDRHX3NkWHBtaDZfeTBFcnM0VklXNnk1cldn?oc=5",
+      "published": "Tue, 22 Dec 2026 20:58:00 GMT",
+      "source": "DroneXL"
     },
     {
       "title": "Counter-Drone Protection an Every Marine Problem - National Defense Magazine",
@@ -86,16 +86,16 @@
       "source": "sUAS News"
     },
     {
+      "title": "Motorola Solutions Strengthens U.S. Military Airspace Defense with up to $200 Million Counter-Drone Award - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaWdFV3RtSDFNa01IeU82SUQwMnNfeVRkM09Wa24tRjJXRHZ4NzFuTWlla3plc0Q2cmdybWhQTmxUcHpGNG9MYnFwQ2JVVjVDZlMxRUpmU0FmdjF4UC1nc1R6YUhOS0xZSVV6X3AwZXZReENlbWcwRVpHZmduUHBmaDZnMWZKWTE3ZkpFWlVkWTFBUm1DNjVlbEdXVldvMlc0Y3A5NFlMVXFqTmpyejl1bVBicWZCZkthSF82ekt3THlGdGs5QzBHWG5MajQ4RUJpQzBYU2QwS1RnQXhPcXh6UEJxUmlrLTdwaDFqSG9kZjZESUxGcFRV?oc=5",
+      "published": "Wed, 16 Dec 2026 19:31:00 GMT",
+      "source": "Morningstar"
+    },
+    {
       "title": "DoW Accelerates Army Counter-Drone Capabilities - Army.mil",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMlRPdEJGNVZ4SVVHaTJieWxJNTNJSkcydDVTZTdPeHRKRllHb0VRRmRQNTdtMnFHcF9qODUzSV9temZhZjhURV9BT3Z4UlZGNjkzaUlDdmxLaFZ0cUhIZy1xM2k1TzZzbTVPdG1SRTNocURNaXBlZXlWREV3M3d1YzRZdS1nSV9JeHVr0gGQAUFVX3lxTE55NXN1dnk1UHNfRE1rb0RBcXdPM1pKdFY0MzM0ZGxWeWR2OHRyemVnZmh3SVZIYzFqcHZEM0VXbkRGU1ZPQ2NGU1hYMUIyblNPQ21yWU5TY1d1dUtzMTJ6QjgxOE5hSnUycnhJZHZmREhnZ0czeC04a1k2dGk1SkVzT3BHcTA0R3JuNTJjR2NvWA?oc=5",
       "published": "Wed, 18 Nov 2026 08:00:00 GMT",
       "source": "Army.mil"
-    },
-    {
-      "title": "US Army Awards L3Harris $500M IDIQ Counter-UAS Contract - L3Harris\u00ae Fast. Forward.",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbmp1NkJoOHIyeFRDaUo4bDEyTVdQc083TkZSU28zSndKVUdId3llLS1UZ2c5S2lIc01ma1hvckE0dHJXaFVTTjZBbTU3UGluNlhoWkhjY1puY3NpQmQ5djJZOXhVYklxenZYR0c2WmV6dWtDSXlrcTJIY3Z4d0p2WktqeDhxQVlma0phTUtNOHp2OGZndm52aTJtaEE3M0VaZlhIeVBhcV9aWGtzUW1Z?oc=5",
-      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "source": "L3Harris\u00ae Fast. Forward."
     },
     {
       "title": "KDEX NEWS: Two South Korean Primes Debut Counter-UAS Solutions - National Defense Magazine",
@@ -116,10 +116,10 @@
       "source": "DefenseScoop"
     },
     {
-      "title": "Pentagon Awards $500 Million Counter-Drone Contract to DZYNE - Israel Defense",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DMi1hdllVV2tybDdyWnRySHB2bU5fb1dkYlFScWhVU3N0ZUd0TlZlTFpPZzZOa2YtdjBXN2phVWZjc2p3dlJLY2QzSzJnMzNVSWw1OENrLTI?oc=5",
-      "published": "Mon, 21 Dec 2026 08:01:00 GMT",
-      "source": "Israel Defense"
+      "title": "US Army Awards L3Harris $500M IDIQ Counter-UAS Contract - L3Harris\u00ae Fast. Forward.",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbmp1NkJoOHIyeFRDaUo4bDEyTVdQc083TkZSU28zSndKVUdId3llLS1UZ2c5S2lIc01ma1hvckE0dHJXaFVTTjZBbTU3UGluNlhoWkhjY1puY3NpQmQ5djJZOXhVYklxenZYR0c2WmV6dWtDSXlrcTJIY3Z4d0p2WktqeDhxQVlma0phTUtNOHp2OGZndm52aTJtaEE3M0VaZlhIeVBhcV9aWGtzUW1Z?oc=5",
+      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "source": "L3Harris\u00ae Fast. Forward."
     }
   ]
 }
