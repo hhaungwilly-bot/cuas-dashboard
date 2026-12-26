@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T01:13:08.770777",
+  "last_updated": "2026-12-26T07:20:32.083128",
   "articles": [
     {
       "title": "JIATF-401 Publishes Counter-Drone Fundamentals Handbook to Accelerate Joint Force Learning - U.S. Department of War (.gov)",
@@ -36,12 +36,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM2xmZ3ZCWXVQeVlSbU93bWR6RHhVLUN5Q3A4YV9mak5wcnBqazVCSFM3WXFTUDdsbzVvVFhCLU14ZGpWZ3cwX0JrNEV5VG1COHhrUXdKOFBRYmltcHRsZlpkRnpFMXQtNlAxcVBSVmo3dm5KQjZHMTVHNWtJTlFpQ1pMNkVFbkVFb00ySWw4YUR5c0RUb0d6Y0l4OFJ6N2EtR1Ewb3haNzRBX0pHY1dWVDdkeVY3ajdMZE80?oc=5",
       "published": "Wed, 09 Dec 2026 08:00:00 GMT",
       "source": "National Defense Magazine"
-    },
-    {
-      "title": "Pentagon Drone Defense Handbook Says Attackers Still Have the Edge - DroneXL",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQODRHSDZvdThpa3hNQklQbmdPOVJ4Q0N6WjM4bVJBUTQ4Yl8tUTBod2xqUmJiWTI1UThBUG9ySXQ3NlJCcmE5WkRTZHVfUVlxeENQejZtUVpGQUlEY29VbjRlWC1pQkpTNDRHX3NkWHBtaDZfeTBFcnM0VklXNnk1cldn?oc=5",
-      "published": "Tue, 22 Dec 2026 20:58:00 GMT",
-      "source": "DroneXL"
     },
     {
       "title": "DoW Accelerates Army Counter-Drone Capabilities - Army.mil",
@@ -110,15 +104,21 @@
       "source": "Virginia Tech News"
     },
     {
+      "title": "Restructuring Tactical Drone Defense for the European Frontline - Army.mil",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTE4aU9pYWpHS3NoWDk3ZlB6azFsX3o4ODlzMmtRSnkyRkctNDBadEs4Q09TdVdxQUhkcXdJRnBsd0VBMzg2MEN2cm5IblVnbk9FdGlNTi1KcFdrSUd3NWpQV1BOTjFzbEtpelZUNnhwRUFLdkozZkxwb200OE9vMEZoT3RDT2JzX0ZvZDBUSDAtUW1jX2RxeWdWZjUyUkJF0gGmAUFVX3lxTFBHY3RyN21vVFdQWGRkbGlaNjc5akNNRjhXamRKZU13V1NSQTZFazZTTm4wM0tucU95dFVRY2w0V0kteVYzRk5pZWRWdWFIeWNMckpWbzljY0ctUm9yaWw1b2J1RW1DOEhhR0Z0SnNyMUJsaVJ4RUt3d2U1Nm1OSmlQdU1wUzZZZUM4elFZNHVJQVVVT2VWQ2dQZlotY2RzVXZsYm5LNlE?oc=5",
+      "published": "Tue, 13 Oct 2026 07:00:00 GMT",
+      "source": "Army.mil"
+    },
+    {
       "title": "Air Force, Secret Service Strengthen Counter-Drone Readiness - U.S. Department of War (.gov)",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObi1WeUR1RnFRWXh6Sy1ERVVZYUh4TkszaXBVWXoyODNMcGg4VkhNMTN3bHRNeTgwSXN2U241bWdDZXpTek9Hc2JLX1BIR3RlYm5yNkdQU0ZDOGVtUkZlNnBaREpsYmR6Qkc5Sm12VlozZHZMU2ZIT1F3d2owRHBMWE1mSWNnWFVaQjdQRGpPYnhEdDh6QnpKVi1Vam1mVk9mRmo4djVROHZYbmFGQ294SHpBSVlqTm9fSUd5ZV9jSQ?oc=5",
       "published": "Thu, 05 Nov 2026 08:00:00 GMT",
       "source": "U.S. Department of War (.gov)"
     },
     {
-      "title": "Restructuring Tactical Drone Defense for the European Frontline - Army.mil",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTE4aU9pYWpHS3NoWDk3ZlB6azFsX3o4ODlzMmtRSnkyRkctNDBadEs4Q09TdVdxQUhkcXdJRnBsd0VBMzg2MEN2cm5IblVnbk9FdGlNTi1KcFdrSUd3NWpQV1BOTjFzbEtpelZUNnhwRUFLdkozZkxwb200OE9vMEZoT3RDT2JzX0ZvZDBUSDAtUW1jX2RxeWdWZjUyUkJF0gGmAUFVX3lxTFBHY3RyN21vVFdQWGRkbGlaNjc5akNNRjhXamRKZU13V1NSQTZFazZTTm4wM0tucU95dFVRY2w0V0kteVYzRk5pZWRWdWFIeWNMckpWbzljY0ctUm9yaWw1b2J1RW1DOEhhR0Z0SnNyMUJsaVJ4RUt3d2U1Nm1OSmlQdU1wUzZZZUM4elFZNHVJQVVVT2VWQ2dQZlotY2RzVXZsYm5LNlE?oc=5",
-      "published": "Tue, 13 Oct 2026 07:00:00 GMT",
+      "title": "JIATF-401 leads a new era in counter-SUAS defense - Army.mil",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbU5xT0hvTks0MU5Hbi1taFZzbVhLMFlYR0NSUm45WV9mNXV2OHdfQ2V4QXF2MVdWd2ZCZ2NQWWFWUXQ3ckRWSHAwT2FTQlFmOUtoa3VkUjVJRTA1OXpoUHpDQzRDcWVxNmhQX1hXT3ExWjBJZ2xES0JNZnJURnl2Nlh1MGVoYWpIQWtSZTJn0gGTAUFVX3lxTE5RcV92R1N0aG9URFhlM0FuNmtBS3FjTVc4dXJhUjVSLWhacENJTUxMeFpxMDctaW1IeHk0clFZT0dWRy15aGk5N0lLTkgxdVhueGltUFlvcTl5cml4bmZRNUFVUGJYOVNKR0VsMGNpc1ZheG1jMHZLQ1VIYktKUEo3MUlfdXFDcUF2dXhaY0drQmtaVQ?oc=5",
+      "published": "Tue, 27 Oct 2026 07:00:00 GMT",
       "source": "Army.mil"
     }
   ]
